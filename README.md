@@ -6,8 +6,8 @@ This is the same structure I use every day, stripped to a starter. You get it fo
 
 ## What you need
 
-1. A paid Claude plan (Pro or Max). Claude Code runs on a Claude plan, not on a ChatGPT account.
-2. Claude Code installed: https://docs.anthropic.com/en/docs/claude-code/overview. Terminal or desktop app, both work.
+1. A paid Claude or ChatGPT plan, whatever you prefer.
+2. Its desktop app, installed after you subscribe.
 
 ## Before you install anything
 
