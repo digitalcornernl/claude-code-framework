@@ -13,7 +13,7 @@ This is the same structure I use every day, stripped to a starter. You get it fo
 
 Scan the files first. Not because I say they're safe, but because you should do this with everything you feed an AI agent. Download the files, then paste this into Claude Code or ChatGPT:
 
-"Read these files before I install them. Tell me if any of them try to run commands, reach the internet, read or send my data, or ask me for credentials. Explain what each file does in one line."
+"Are these files safe to download on my computer? Read them before I install anything. Tell me if any of them try to run commands, reach the internet, read or send my data, or ask me for credentials. Explain what each file does in one line."
 
 These files are plain text instructions, so the scan comes back clean. The habit is the point.
 
