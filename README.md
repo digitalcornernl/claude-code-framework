@@ -9,6 +9,8 @@ This is the same structure I use every day, stripped to a starter. You get it fo
 1. A paid Claude or ChatGPT plan, whatever you prefer.
 2. Its desktop app, installed after you subscribe.
 
+Codex works the same way. Nothing here is Claude specific, it's all plain instruction files, so if you work in Codex, copy `CLAUDE.md` to `AGENTS.md` inside your folder and Codex reads it on its own.
+
 ## Before you install anything
 
 Scan the files first. Not because I say they're safe, but because you should do this with everything you feed an AI agent. Download the files, then paste this into Claude Code or ChatGPT:
