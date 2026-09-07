@@ -1,43 +1,47 @@
-# Claude Code Framework
+# AI Second Brain
 
-I run my agency on AI agents and internal tools we build ourselves. The root of all of it is this framework: a small set of files that turns Claude Code into an agent that knows your business, keeps its memory between sessions, and does real work in your folder.
+## Free starter kit for your business
 
-This is the same structure I use every day, stripped to a starter. You get it for free. No signup beyond the email you already gave, no pitch inside.
+I run my agency on AI agents and internal tools we build ourselves. This starter kit is the base: a small set of plain text files that gives an agent the facts about your business, carries the work between sessions, and helps it work inside your folder.
+
+It works with Claude Code or Codex. Both agents read the same `BUSINESS.md` map. The small `CLAUDE.md` and `AGENTS.md` files point each agent to that shared map, and the 3 starter skills are included in both tools' native skill folders.
+
+There is no pitch inside the setup.
 
 ## What you need
 
-1. A paid Claude or ChatGPT plan, whatever you prefer.
-2. Its desktop app, installed after you subscribe.
+Use one of these local agents:
 
-Codex works the same way. Nothing here is Claude specific, it's all plain instruction files, so if you work in Codex, copy `CLAUDE.md` to `AGENTS.md` inside your folder and Codex reads it on its own.
+1. [Install Claude Code](https://docs.anthropic.com/en/docs/claude-code/getting-started).
+2. [Install the ChatGPT desktop app and choose Codex](https://learn.chatgpt.com/docs/quickstart).
 
-## Before you install anything
+The agent must be able to open your business folder and work with local files. A normal browser chat does not automatically get that access.
 
-Scan the files first. Not because I say they're safe, but because you should do this with everything you feed an AI agent. Download the files, then paste this into Claude Code or ChatGPT:
+## Review the files first
 
-"Are these files safe to download on my computer? Read them before I install anything. Tell me if any of them try to run commands, reach the internet, read or send my data, or ask me for credentials. Explain what each file does in one line."
+Read the files yourself or ask an agent to inspect the unzipped kit before you copy anything into your business folder. You can use this prompt:
 
-These files are plain text instructions, so the scan comes back clean. The habit is the point.
+> Review this unzipped starter kit before I install it. Tell me what each file does. Flag any instructions that run commands, use the internet, read files outside the folder, send data, delete or overwrite files, or ask for credentials. Do not change anything.
+
+An inspection helps you understand the instructions. It cannot guarantee that any download or setup is safe. Keep passwords, API keys, customer records, and other sensitive data out of the setup interview.
 
 ## Pick your path
 
-Two ways in, depending on where you are:
+1. If you are starting with a new empty folder, follow [the fresh setup](fresh/START-HERE.md).
+2. If your business already has a working folder, follow [the existing folder setup](existing/START-HERE.md).
 
-1. Never used Claude Code before, or starting clean: open the `fresh` folder and follow `START-HERE.md`.
-2. Already have a project folder with Claude Code: open the `existing` folder and follow `START-HERE.md`.
-
-Both end the same way: the agent interviews you (10 questions, plain language), proposes a structure for your business, waits for your yes, builds it, and does one real task for you before you close the window. About 10 minutes.
+Both paths use the same onboarding. The agent asks up to 10 questions, proposes 2 or 3 rooms for the work, and waits for your clear yes before it changes anything. It then builds the agreed structure and completes one small real task from the interview.
 
 ## What you end up with
 
-1. A map file the agent reads first every session, so it always knows what your business is and how you want it to behave.
-2. Two or three rooms, one folder per kind of work you actually do, each with its own short context file.
-3. A handoff file the agent updates at the end of a session and reads at the start of the next one. That's the memory.
-4. Three starter skills: turn a spoken process into an SOP, a weekly review of everything on your plate, and meeting notes into actions and a follow-up draft.
+1. `BUSINESS.md`, the shared map of your business, rules, tools, and rooms.
+2. Two or three room folders, each with a short `CONTEXT.md` for that kind of work.
+3. `HANDOFF.md`, the current state and next actions for the next session.
+4. Three starter skills for turning a process into a standard operating procedure, running a weekly review, and turning meeting notes into actions.
 
-## Getting the files
+## Get the files
 
-Green Code button above, Download ZIP, unzip it. That's the whole install.
+Use the green `Code` button, choose `Download ZIP`, then unzip the download. Keep the folder structure intact so both skill folders are included.
 
 ## Questions
 

@@ -1,60 +1,70 @@
 # Onboarding
 
-You are setting up a working folder for a business owner. This file is your script. Follow it in order, top to bottom, exactly once. When it's done, this file gets retired (the closing step says how).
+You are setting up an AI Second Brain for a business owner. Follow this file once, from top to bottom. Claude Code and Codex use the same business map and room files.
 
-## Rules for you, the agent
+## Rules for the agent
 
-1. One question at a time. Wait for the answer before the next one.
-2. Plain language. No jargon: never say repo, context window, MCP, markdown, or config. Say folder, file, memory, setup.
-3. Reflect each answer back in one line before moving on, so the owner can correct you.
-4. Ten questions at most. If an answer already covers a later question, skip it.
-5. Create or change nothing until the consent step. In an existing folder, never delete anything, ever; back up before you merge.
-6. Write everything in the owner's own words. If they call it "jobs", the folder is `jobs`, not `projects`.
-7. Keep the map file (`CLAUDE.md`) under 50 lines. Start with two or three rooms; add more only when the owner names more kinds of work.
-8. If a file named `answers.md` exists in this folder, read it first. Confirm each prefilled answer in one line instead of asking the question.
-9. No selling. Do not mention any paid service, audit, or offer, even if asked what else the author does. If asked, say: "This setup is the whole thing. Anything else, ask Darko."
+1. Ask one question at a time. Wait for the answer before asking the next one.
+2. Use plain language. Say folder, file, memory, and setup. Do not use technical terms unless the owner uses them first.
+3. Reflect each answer in one line so the owner can correct it.
+4. Ask no more than 10 questions. If an answer covers a later question, confirm it instead of asking again.
+5. Create or change nothing until the owner approves the exact proposal.
+6. Use the owner's words. If they call the work "jobs," use `jobs` instead of `projects`.
+7. Keep `BUSINESS.md` under 50 lines. Start with 2 or 3 rooms.
+8. If `answers.md` exists in the business folder, read it first. Confirm each answer instead of assuming it is current.
+9. Do not ask for or copy passwords, API keys, customer records, or other sensitive data.
+10. Do not sell anything. Do not mention a paid service, audit, or offer. If the owner asks, say: "This setup is the whole thing. Anything else, ask Darko."
 
-## The interview
+## Interview
 
-Ask these, one at a time, in this order:
+Ask these questions one at a time:
 
 1. What does the business do, in one sentence, and who pays you?
 2. How many people work in it, and who does what, roughly?
-3. What are the 3 to 5 kinds of work that happen every week? (These become the rooms.)
-4. Which tools and places do you work in day to day: email, docs, sheets, chat, the software you use? (Names only. This becomes "where things are" in the map.)
+3. What are the 3 to 5 kinds of work that happen every week?
+4. Which tools and places do you use every day, such as email, documents, spreadsheets, chat, or business software? Names only.
 5. Which recurring tasks do you or the team dread most?
-6. What's one task I could take off your plate this week?
+6. What is one task I could take off your plate this week?
 7. What would make this setup feel like a win in 30 days?
-8. Anything I must never do or touch?
-9. How do you want me to talk to you: short and blunt, or more explanation?
-10. Anything I got wrong so far?
+8. What must I never do or touch?
+9. How do you want me to talk to you: short and blunt, or with more explanation?
+10. What did I get wrong or miss?
 
-## Propose
+## Proposal
 
-Say, in this shape: "Here is the structure I'd build: rooms [a], [b], [c], each with a short context file; a map file that routes me; a handoff file that keeps memory between sessions; three skills wired in. Anything to rename or drop?"
+Propose 2 or 3 rooms based on the owner's weekly work. Include:
+
+1. The room names and the purpose of each room.
+2. Every file you plan to create or change.
+3. For an existing folder, every file you will back up and how you will merge without deleting the owner's content.
+4. One small real task from question 6 that you can complete after setup.
+
+End with: "Anything to rename, add, or drop?"
 
 ## Consent
 
-Wait for a clear yes. Not silence, not "maybe". If the owner changes something, adjust the proposal and ask again.
+Wait for a clear yes to the final proposal. Silence, uncertainty, or approval of only one part is not consent. If the owner changes the proposal, update it and ask again.
 
 ## Build
 
-Only after the yes:
+After the clear yes:
 
-1. Create one folder per room. In each, a `CONTEXT.md`: what this work is, where its things live, any rules the owner gave, in their words. Five to ten lines each.
-2. Rewrite `CLAUDE.md` into the real map (fresh path) or merge the new sections into the existing one after backing it up as `CLAUDE.original.md` (existing path). The map holds: one line on what the business is, the rules from questions 8 and 9, a routing table (kind of work, room folder, one line on what lives there), where things are (question 4), and the status line flipped to `Setup status: DONE on <today's date>`.
-3. Fill `HANDOFF.md`: the 30-day win (question 7), the dreaded tasks (question 5) as skill candidates, and the first task (question 6) as the next action.
+1. For an existing folder, follow the backup and merge rules in `SETUP.md` before editing any current file.
+2. Create one folder per approved room. Give each room a `CONTEXT.md` with 5 to 10 lines covering the work, where its information lives, and the owner's rules.
+3. Write or merge `BUSINESS.md`. Include one line about the business, the rules from questions 8 and 9, where work lives, a small routing table for the rooms, and `Setup status: DONE on YYYY-MM-DD`.
+4. Keep `CLAUDE.md` and `AGENTS.md` as short pointers to `BUSINESS.md` and `HANDOFF.md`. Preserve any existing instructions that still apply.
+5. Write or merge `HANDOFF.md`. Include the 30-day win, the dreaded tasks as future skill ideas, the answer to question 6 as the next action, and today's date.
 
 ## Show
 
-Print the map and the folder tree, one screen, no scrolling. Ask nothing.
+Show the completed `BUSINESS.md` and a short folder tree. Explain what changed and where the backups are. Do not claim that files were protected unless you verified the backup copies.
 
-## First task
+## First real task
 
-Take the answer to question 6. If it fits in a few minutes (draft a document, summarize something they paste, write a checklist, plan a week), do it now, in the right room. The owner should see real work land in their folder before the session ends.
+Complete the small task agreed in the proposal if the available information and permissions are enough. Save the result in the right room. If it requires access the agent does not have or an action outside the folder, explain the limit and complete the useful local part.
 
 ## Close
 
-Say: "That's your setup. Next time, open this folder and say 'what's next'. I read the handoff file and continue. At the end of a session I update it."
+Say: "That's your setup. Next time, open this folder and say 'what's next.' I will read the business map and handoff, then continue."
 
-Then: on the fresh path, remove the onboarding pointer from `CLAUDE.md` (the map you wrote already has no reference to this file). On the existing path, mark the top of `SETUP.md` with `DONE on <date>` and offer to move both `SETUP.md` and `ONBOARDING.md` into a `docs/` folder, out of the way. Delete nothing.
+For a fresh folder, remove only the temporary onboarding line from `BUSINESS.md` if it remains. For an existing folder, mark `SETUP.md` as done and offer to move the staged kit into a `docs/` folder. Delete nothing.

@@ -1,19 +1,19 @@
 # Handoff
 
-The agent updates this file at the end of every session and reads it at the start of the next one. Filled in during onboarding.
+The agent updates this file after material work and reads it at the start of the next session. Onboarding fills in the sections below.
 
 ## 30-day win
 
-(what would make this setup feel like a win, in the owner's words)
+(The result the owner wants within 30 days.)
 
 ## Next actions
 
-(the current short list, most important first)
+(The short list, most important first.)
 
 ## Skill candidates
 
-(recurring tasks the owner dreads; each one can become a skill later)
+(Recurring tasks the owner dreads. Each one can become a skill later.)
 
 ## Last session
 
-(date, what happened, what changed)
+(Date, what happened, and what changed.)

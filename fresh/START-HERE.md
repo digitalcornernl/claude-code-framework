@@ -1,14 +1,14 @@
-# Start here
+# Start here with a new folder
 
-Ten steps, about 10 minutes. You need a paid Claude plan (Pro or Max).
+Use this path for a new empty business folder. Claude Code and Codex both use the same files.
 
-1. Install Claude Code: https://docs.anthropic.com/en/docs/claude-code/overview (terminal or desktop app, either works).
-2. Sign in when it asks.
-3. Make a new folder on your computer, named after your business.
-4. Copy into that folder: everything inside this `fresh` folder, plus the `ONBOARDING.md` file and the `.claude` folder from the top of the ZIP.
-5. If you can't see the `.claude` folder after unzipping, your computer is hiding dot files. On Mac press Cmd Shift Period in Finder; on Windows turn on "Hidden items" in the View menu.
-6. Open Claude Code in that folder (in the desktop app: Open Folder; in the terminal: go to the folder and type `claude`).
-7. Type: start
-8. Answer the questions. Plain answers, your words.
-9. Say yes when the proposal looks right. The agent builds your folder and does one real task for you.
-10. Done. Next session, open the folder and say "what's next".
+1. Install either [Claude Code](https://docs.anthropic.com/en/docs/claude-code/getting-started) or the [ChatGPT desktop app with Codex](https://learn.chatgpt.com/docs/quickstart), then sign in.
+2. Make a new empty folder named after your business.
+3. Copy `BUSINESS.md`, `CLAUDE.md`, `AGENTS.md`, `HANDOFF.md`, and `START-HERE.md` from this `fresh` folder into the new folder.
+4. Copy `ONBOARDING.md`, `.claude`, and `.agents` from the kit's top folder into the new folder. Keep all 3 skill folders inside both hidden folders.
+5. If you cannot see `.claude` or `.agents`, show hidden files. On macOS, press Command Shift Period in Finder. On Windows, turn on `Hidden items` in the `View` menu.
+6. Open the new business folder in Claude Code or Codex. A browser chat without folder access cannot run this setup for you.
+7. Type: `start the onboarding`
+8. Answer up to 10 questions in your own words.
+9. Review the proposed rooms, files, and first task. The agent changes files only after you give a clear yes.
+10. After the agent finishes, review the new files and the first completed task. Next time, open the same folder and ask: `what's next?`
